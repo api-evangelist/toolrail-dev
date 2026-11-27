@@ -1,4 +1,4 @@
-# toolrail-dev
+# Toolrail
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,120 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-toolrail-dev is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://toolrail.dev/
+Toolrail provides a utility API for AI agents, offering services such as PDF generation, public holidays and business days data, EU VAT rates and validation, ECB foreign‑exchange rates, IBAN and phone validation, QR codes, and Chilean operational data. It operates on a pay‑per‑call model using the x402 protocol (USDC on Base/Solana) with no API keys or subscriptions required.
+
+**Areas:** API · Utility · AI · Payments · Data
+
+## Toolrail on APIs.io
+
+Everything profiled for Toolrail is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/toolrail-dev/](https://apis.io/providers/toolrail-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (16)
+
+- [Toolrail Alertas API](https://apis.io/apis/toolrail-dev/toolrail-dev-alertas-api/) — The Alertas API from Toolrail — 1 operation(s) for alertas.
+- [Toolrail Ar API](https://apis.io/apis/toolrail-dev/toolrail-dev-ar-api/) — The Ar API from Toolrail — 2 operation(s) for ar.
+- [Toolrail Br API](https://apis.io/apis/toolrail-dev/toolrail-dev-br-api/) — The Br API from Toolrail — 3 operation(s) for br.
+- [Toolrail Cl API](https://apis.io/apis/toolrail-dev/toolrail-dev-cl-api/) — The Cl API from Toolrail — 12 operation(s) for cl.
+- [Toolrail Co API](https://apis.io/apis/toolrail-dev/toolrail-dev-co-api/) — The Co API from Toolrail — 1 operation(s) for co.
+- [Toolrail Days API](https://apis.io/apis/toolrail-dev/toolrail-dev-days-api/) — The Days API from Toolrail — 2 operation(s) for days.
+- [Toolrail Fx API](https://apis.io/apis/toolrail-dev/toolrail-dev-fx-api/) — The Fx API from Toolrail — 2 operation(s) for fx.
+- [Toolrail Guia API](https://apis.io/apis/toolrail-dev/toolrail-dev-guia-api/) — The Guia API from Toolrail — 1 operation(s) for guia.
+- [Toolrail Historial API](https://apis.io/apis/toolrail-dev/toolrail-dev-historial-api/) — The Historial API from Toolrail — 1 operation(s) for historial.
+- [Toolrail Latam API](https://apis.io/apis/toolrail-dev/toolrail-dev-latam-api/) — The Latam API from Toolrail — 6 operation(s) for latam.
+- [Toolrail Mx API](https://apis.io/apis/toolrail-dev/toolrail-dev-mx-api/) — The Mx API from Toolrail — 1 operation(s) for mx.
+- [Toolrail PDF API](https://apis.io/apis/toolrail-dev/toolrail-dev-pdf-api/) — The Pdf API from Toolrail — 1 operation(s) for pdf.
+- [Toolrail Pe API](https://apis.io/apis/toolrail-dev/toolrail-dev-pe-api/) — The Pe API from Toolrail — 1 operation(s) for pe.
+- [Toolrail Qr API](https://apis.io/apis/toolrail-dev/toolrail-dev-qr-api/) — The Qr API from Toolrail — 1 operation(s) for qr.
+- [Toolrail Validate API](https://apis.io/apis/toolrail-dev/toolrail-dev-validate-api/) — The Validate API from Toolrail — 3 operation(s) for validate.
+- [Toolrail Vat API](https://apis.io/apis/toolrail-dev/toolrail-dev-vat-api/) — The Vat API from Toolrail — 3 operation(s) for vat.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Toolrail Agentic Access](https://apis.io/agentic-access/toolrail-dev/toolrail-dev-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Toolrail API Rules](https://apis.io/rules/toolrail-dev/toolrail-dev-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Toolrail Domain Security](https://apis.io/security/toolrail-dev/toolrail-dev-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Toolrail Plans Pricing](https://apis.io/plans/toolrail-dev/toolrail-dev-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://toolrail.dev/)
+- [Documentation](https://toolrail.dev/pdf/templates)
+
+## API Evangelist rating
+
+**Kin Score 32.8** — thin · rubric 0.27.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 45.9 |
+| Contract governance | 65.5 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 9.5 |
+| Access clarity | 28.4 |
+
+**Agent readiness 32.4** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 8.5** — Energy & Utilities
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/toolrail-dev/](https://apis.io/providers/toolrail-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Toolrail: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/toolrail-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
